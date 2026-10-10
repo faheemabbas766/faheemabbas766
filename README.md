@@ -138,7 +138,7 @@ The edge is not just speed. The edge is better focus, better iteration, and more
 ```yaml
 name: Faheem Abbas
 role: Mobile application developer + Flutter contributor + AI-native product builder
-education: Computer Science @ Arid Agriculture University
+education: Computer Science @ Arid University
 currently_at: Invotyx
 works_like:
   - architecture first
@@ -207,3 +207,11 @@ If you want someone who can build polished mobile apps, improve codebase quality
 - Portfolio: [faheemabbas766.github.io](https://faheemabbas766.github.io/)
 - LinkedIn: [linkedin.com/in/faheemabbas766](https://linkedin.com/in/faheemabbas766)
 - Email: [faheemabbas766@gmail.com](mailto:faheemabbas766@gmail.com)
+
+## Tested engineering evidence
+
+- [Hostel Manager case study](https://faheemabbas766.github.io/engineering.html): independent Flutter/Firebase app covering occupancy, fees, payments and checkout; 81 passing app tests. Full application code and private records are not published.
+- [Public fee-ledger Cubit example](https://github.com/faheemabbas766/faheemabbas766.github.io/tree/main/examples/fee_ledger): new October 2026 standalone sample with repository injection, explicit state transitions, retry handling and 10 passing tests. New AI-assisted engineering work, not historical client code.
+- [Flutter iOS shipping](https://faheemabbas766.github.io/resume.html): Android/iOS Flutter delivery, Xcode and App Store Connect submissions. Native Swift/SwiftUI expertise is not claimed.
+
+Current employer: Invotyx (June 2024–Present). Available with a 30-day notice period. Freelance work July 2023–November 2024 was part-time alongside employed roles.
