@@ -33,6 +33,8 @@ I build modern mobile applications across Flutter, Android, and iOS with strong 
 I am a Flutter contributor from Pakistan with merged pull requests in Flutter ecosystem repositories used by developers worldwide, including <code>flutter/flutter</code> and <code>flutter/packages</code>.
 </p>
 
+I contributed an Android App Links tooling fix and regression test that shipped in Flutter 3.50. [Official Flutter 3.50 release notes](https://docs.flutter.dev/release/release-notes/release-notes-3.50.0#android).
+
 <!-- FLUTTER_PRS:START -->
 <!-- This section is maintained by scripts/update_flutter_prs.py. -->
 
