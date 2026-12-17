@@ -2,10 +2,10 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:1d4ed8,100:06b6d4&text=Faheem%20Abbas&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Contributor%20%7C%20Flutter%20%2B%20Android%20%2B%20iOS%20%7C%20AI-Native%20Builder&descSize=18&descAlignY=58" alt="Faheem Abbas banner" />
 
-# Flutter Contributor. Mobile Systems. Clean Delivery.
+# Flutter + AI Engineer. 9 Merged Flutter PRs. Real Products.
 
 <p>
-I build modern mobile applications across Flutter, Android, and iOS with strong architecture, polished product thinking, AI tools, agentic coding, and developer automation.
+Flutter + Applied AI engineer with 3+ years of professional Flutter experience. I build mobile apps, real-time voice agents and full products end to end: Flutter, Android, iOS, TypeScript backends, PostgreSQL/Supabase and Gemini Live.
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio%20Site-FBBF24?style=for-the-badge&logo=googlechrome&logoColor=111827)](https://faheemabbas766.github.io/)
@@ -61,6 +61,19 @@ I contributed an Android App Links tooling fix and regression test that shipped 
 Dedicated profile: [Flutter contributor from Pakistan](https://faheemabbas766.github.io/flutter-contributors-pakistan.html)
 
 > I contribute where the review bar is public, the standards are real, and the impact is visible.
+
+---
+
+## Products I Build
+
+| Product | What it is | Stack |
+| --- | --- | --- |
+| Hostel Manager | Hostel operations software used by paying hostels: rooms, residents, fees, staff activity log | Flutter web, Supabase/PostgreSQL, Firebase |
+| Mehmaan | AI voice and WhatsApp agent for event halls, Urdu/English | TypeScript, Gemini Live, WebSockets |
+| GymDesk | Gym operations SaaS | Next.js, NestJS, PostgreSQL |
+| RexWise voice gateway | Connects real phone calls to a live AI voice agent | Android, SIP/RTP, Gemini Live |
+
+Product source is private because real customers use it. Walkthroughs on request.
 
 ---
 
@@ -139,9 +152,10 @@ The edge is not just speed. The edge is better focus, better iteration, and more
 
 ```yaml
 name: Faheem Abbas
-role: Mobile application developer + Flutter contributor + AI-native product builder
+role: Flutter + Applied AI engineer, Flutter contributor, product builder
 education: Computer Science @ Arid University
-currently_at: Invotyx
+experience: 3+ years professional Flutter (Invotyx, Jun 2024 - Aug 2026)
+availability: immediate
 works_like:
   - architecture first
   - product minded
@@ -216,4 +230,4 @@ If you want someone who can build polished mobile apps, improve codebase quality
 - [Public fee-ledger Cubit example](https://github.com/faheemabbas766/faheemabbas766.github.io/tree/main/examples/fee_ledger): new October 2026 standalone sample with repository injection, explicit state transitions, retry handling and 10 passing tests. New AI-assisted engineering work, not historical client code.
 - [Flutter iOS shipping](https://faheemabbas766.github.io/resume.html): Android/iOS Flutter delivery, Xcode and App Store Connect submissions. Native Swift/SwiftUI expertise is not claimed.
 
-Current employer: Invotyx (June 2024–Present). Available with a 30-day notice period. Freelance work July 2023–November 2024 was part-time alongside employed roles.
+Invotyx: June 2024–August 2026. Available to join immediately. Freelance work July 2023–November 2024 was part-time alongside employed roles.
