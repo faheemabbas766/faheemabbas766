@@ -5,7 +5,7 @@
 # Flutter + AI Engineer. 9 Merged Flutter PRs. Real Products.
 
 <p>
-Flutter + Applied AI engineer with 3+ years of professional Flutter experience. I build mobile apps, real-time voice agents and full products end to end: Flutter, Android, iOS, TypeScript backends, PostgreSQL/Supabase and Gemini Live.
+Flutter + Applied AI engineer with about 4 years of professional Flutter experience, working remotely with clients worldwide at affordable rates. I build mobile apps, real-time voice agents and full products end to end: Flutter, Android, iOS, TypeScript backends, PostgreSQL/Supabase and Gemini Live.
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio%20Site-FBBF24?style=for-the-badge&logo=googlechrome&logoColor=111827)](https://faheemabbas766.github.io/)
@@ -221,7 +221,7 @@ specializes_in:
 If you want someone who can build polished mobile apps, improve codebase quality, and work across Flutter, Android, iOS, and current AI-native engineering workflows, connect with me.
 
 - Portfolio: [faheemabbas766.github.io](https://faheemabbas766.github.io/)
-- Hire: [Flutter developer in Islamabad](https://faheemabbas766.github.io/flutter-developer-islamabad.html) · [Android app developer in Pakistan](https://faheemabbas766.github.io/android-app-developer-pakistan.html)
+- Hire: [remote Flutter developer](https://faheemabbas766.github.io/hire-remote-flutter-developer.html) · [remote Android developer](https://faheemabbas766.github.io/hire-remote-android-developer.html), for clients worldwide
 - LinkedIn: [linkedin.com/in/faheemabbas766](https://linkedin.com/in/faheemabbas766)
 - Email: [faheemabbas766@gmail.com](mailto:faheemabbas766@gmail.com)
 
