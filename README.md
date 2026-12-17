@@ -221,12 +221,13 @@ specializes_in:
 If you want someone who can build polished mobile apps, improve codebase quality, and work across Flutter, Android, iOS, and current AI-native engineering workflows, connect with me.
 
 - Portfolio: [faheemabbas766.github.io](https://faheemabbas766.github.io/)
+- Hire: [Flutter developer in Islamabad](https://faheemabbas766.github.io/flutter-developer-islamabad.html) · [Android app developer in Pakistan](https://faheemabbas766.github.io/android-app-developer-pakistan.html)
 - LinkedIn: [linkedin.com/in/faheemabbas766](https://linkedin.com/in/faheemabbas766)
 - Email: [faheemabbas766@gmail.com](mailto:faheemabbas766@gmail.com)
 
 ## Tested engineering evidence
 
-- [Hostel Manager case study](https://faheemabbas766.github.io/engineering.html): independent Flutter/Firebase app covering occupancy, fees, payments and checkout; 81 passing app tests. Full application code and private records are not published.
+- [Hostel Manager case study](https://faheemabbas766.github.io/hostel-management-software-case-study.html): my own [hostel management software](https://faheemabbas766.github.io/hostel-management-software-pakistan.html) used by paying hostels in Pakistan; Flutter web on Supabase covering occupancy, fees, payments and checkout; 81 passing app tests ([engineering notes](https://faheemabbas766.github.io/engineering.html)). Full application code and private records are not published.
 - [Public fee-ledger Cubit example](https://github.com/faheemabbas766/faheemabbas766.github.io/tree/main/examples/fee_ledger): new October 2026 standalone sample with repository injection, explicit state transitions, retry handling and 10 passing tests. New AI-assisted engineering work, not historical client code.
 - [Flutter iOS shipping](https://faheemabbas766.github.io/resume.html): Android/iOS Flutter delivery, Xcode and App Store Connect submissions. Native Swift/SwiftUI expertise is not claimed.
 
